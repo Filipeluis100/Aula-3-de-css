@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700;800&display=swap');
+*{
+  margin:0;
+  padding:0;
+  box-sizing: border-box;
+  font-family: 'poppins', sans-serif;  
+}
+/* fundo agora com um tom de verde claro para parecer um app de musica*/
+body{
+  display: flex;
+  justify-content: center;
+  min-height: 100vh; /*vh viewport height*/
+  background-color: lightgreen;  
+}
+.container{
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ flex-wrap: wrap;
+ max-width: 1200px; 
+}
+.container .card{
+ position: relative;
+ width: 320px;
+ height: 440px;
+ /* sombras ajustadas para o brilho sutil */
+ box-shadow: inset 5px 5px 5px rgba(1, 30, 6, 0.4), inset -5px -5px 15px rgba(75, 196, 196, 0.05),5px 5px 15px rgba(0,0,0,0.5);
+ border-radius: 15px;
+ margin: 30px;   
+}
+.container .card .box{
+ position: absolute;
+ left: 20px;
+ right: 20px;
+ bottom: 20px;
+ background: rgb(98, 190, 221);
+ border: 1px solid rgb(110, 228, 183);
+ border-radius: 15px;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ transition: 0.5s;  
+}
+/* gradiente musical neon no hover(verde para laranja) */
+.container .card:hover .box{
+    transform: translateY(-50px);
+    background: linear-gradient(45deg, rgb(139, 81, 214));
+    box-shadow: 0 15px 35px rgba(142,45,226,0.4);
+}
